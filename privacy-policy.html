@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NevUp Bridge — Privacy Policy</title>
+  <style>
+    body { max-width: 720px; margin: 48px auto; padding: 0 24px; font-family: system-ui, sans-serif; font-size: 15px; line-height: 1.7; color: #1e293b; }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 36px; }
+    .updated { color: #64748b; font-size: 13px; margin-bottom: 32px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+
+<h1>NevUp Bridge — Privacy Policy</h1>
+<p class="updated">Last updated: May 2026</p>
+
+<h2>1. Who we are</h2>
+<p>NevUp Bridge ("the Extension") is a Chrome extension developed by NevUp. It works exclusively with the NevUp desktop application installed on your computer.</p>
+
+<h2>2. What data we access</h2>
+<p>The Extension reads the following data from web pages you visit on supported broker and social media platforms:</p>
+<ul>
+  <li><strong>Trade fills</strong> — order confirmations (symbol, side, quantity, price) from Webull, Robinhood, TradingView, and Tradovate.</li>
+  <li><strong>Social media dwell time</strong> — how long you actively view pages on Twitter/X, Reddit, Discord, StockTwits, and YouTube. Only total time in milliseconds is recorded; no post content, usernames, or personal messages are read.</li>
+</ul>
+
+<h2>3. Where your data goes</h2>
+<p><strong>All data stays on your device.</strong> The Extension sends trade fills and social dwell time exclusively to the NevUp desktop application running locally on your computer (via Chrome's native messaging API at <code>127.0.0.1</code>). No data is transmitted to any remote server by the Extension itself.</p>
+
+<h2>4. What we do NOT collect</h2>
+<ul>
+  <li>We do not read post content, messages, or personal profile data from social media.</li>
+  <li>We do not read account balances, portfolio holdings, or login credentials.</li>
+  <li>We do not store any data in the cloud or on NevUp servers through the Extension.</li>
+  <li>We do not track browsing history outside of the listed broker and social media platforms.</li>
+</ul>
+
+<h2>5. Native messaging</h2>
+<p>The Extension uses Chrome's native messaging protocol to communicate with the NevUp desktop application. This communication is local-only (loopback interface). The native host executable must be installed on your computer separately from the Extension.</p>
+
+<h2>6. Permissions justification</h2>
+<ul>
+  <li><strong>nativeMessaging</strong> — required to send trade data to the local NevUp desktop engine.</li>
+  <li><strong>Host permissions (broker sites)</strong> — required to detect trade fill events on each supported broker platform.</li>
+  <li><strong>Host permissions (social sites)</strong> — required to measure dwell time on platforms known to trigger trading FOMO, which the NevUp engine uses to flag behavioral risk.</li>
+</ul>
+
+<h2>7. Data retention</h2>
+<p>The Extension itself retains no data between browser sessions. Any data stored by the NevUp desktop application is governed by the NevUp application's privacy policy and your local storage settings.</p>
+
+<h2>8. Children's privacy</h2>
+<p>This Extension is intended for adult traders. We do not knowingly collect data from users under 18.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We will update the "Last updated" date when this policy changes. Continued use of the Extension after changes constitutes acceptance.</p>
+
+<h2>10. Contact</h2>
+<p>Questions? Email us at <a href="mailto:support@nevup.com">support@nevup.com</a>.</p>
+
+</body>
+</html>
